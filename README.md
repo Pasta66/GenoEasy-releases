@@ -34,25 +34,7 @@ Genogramm-Editor für Therapeuten, Sozialarbeiter und Berater. Erstellen Sie Fam
 
 - Node.js 24+
 - Rust 1.93+ (MSVC)
-- VS Build Tools 2022
-
-### App starten
-
-```powershell
-powershell.exe -ExecutionPolicy Bypass -File "start-dev.ps1"
-```
-
-### Build erstellen
-
-```bash
-npm run tauri build
-```
-
-### Tests ausführen
-
-```bash
-npm run test:run
-```
+- VS Build Tools 2026
 
 ## Lizenz
 
